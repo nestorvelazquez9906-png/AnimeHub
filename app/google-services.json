@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823310251005",
+    "project_id": "animehub-e5a68",
+    "storage_bucket": "animehub-e5a68.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823310251005:android:881aa4a0884d987f549f94",
+        "android_client_info": {
+          "package_name": "com.example.animehub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEXOPtaYsxPL0HXW93kAwRqWwapIqjDEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

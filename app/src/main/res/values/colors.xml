@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fondo principal -->
+    <color name="bg_primary">#0A0E17</color>
+    <color name="bg_card">#141B2B</color>
+    <color name="bg_card_lighter">#1A2333</color>
+    <color name="bg_input">#1E2738</color>
+
+    <!-- Acentos -->
+    <color name="accent_orange">#FF7A45</color>
+    <color name="accent_red">#FF4D4D</color>
+    <color name="accent_gold">#FFD700</color>
+
+    <!-- Textos -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E9AAF</color>
+    <color name="text_hint">#5A6988</color>
+
+    <!-- Estados -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#FF5252</color>
+    <color name="warning">#FFC107</color>
+</resources>
